@@ -46,7 +46,7 @@ Include theme and component script in `~/Components/App.razor` `<head>` and `<bo
 
 ```html
 <head>
-     <!-- Syncfusion Blazor DocumentEditor control's theme style sheet-->
+    <!-- Syncfusion Blazor DocumentEditor control's theme style sheet -->
     <link href="_content/Syncfusion.Blazor.Themes/bootstrap5.css" rel="stylesheet" />
 </head>
 <body>

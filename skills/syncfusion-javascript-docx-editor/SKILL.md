@@ -76,7 +76,7 @@ documenteditor.appendTo('#DocumentEditor');
 
 ## Generate Typescript Code for the User's Project
 
-**Trigger keywords:** "code", "snippet", "how to", "show me", "sample", "example code", "generate code", "implement", "add to component", "configure documenteditor", "create" , "javascript es6 document editor", "docx editor", "document editor", "track changes", "load docx", "comments", "accept changes", "protect document", "find and replace", "content control"
+**Trigger keywords:** "code", "snippet", "how to", "show me", "sample", "example code", "generate code", "implement", "add to component", "configure documenteditor", "create" , "javascript es6 document editor", "docx editor", "document editor", "track changes", "load docx", "comments", "accept changes", "protect document", "find and replace", "content control", "format painter"
 
 **Workflow:**
 1. Analyze the user's request to identify the feature (e.g., track changes, restrict editing, toolbar customization).
@@ -108,6 +108,8 @@ All code snippets and examples are in the `references/` folder. Each file contai
 | getting-started.md                   | Create and Initialize Document Editor    |
 | editor-only.md                       | Configure Editor-Only Mode               |
 | track-changes.md                     | Track Changes and Manage Revisions       |
+| text-format.md                        | Text formatting, including automatic sentence capitalization |
+| export-pdf.md                        | Export the document as PDF on the client side |
 | comments.md                          | Insert, Manage, and Delete Comments      |
 | form-fields.md                       | Create and Manage Form Fields            |
 | find-and-replace.md                  | Find and Replace Text                    |
@@ -115,7 +117,9 @@ All code snippets and examples are in the `references/` folder. Each file contai
 | customize-ribbon.md                  | Customize Ribbon Options                 |
 | ribbon.md                            | Enable and Configure Ribbon UI           |
 | document-protection.md               | Protect and Restrict Document Editing    |
-| paste-formatting.md                  | Paste with Formatting Support            |
+| paste-formatting.md                  | Paste with Formatting, Context Menu, Ribbon and API |
+| table-position.md                    | Get the position of the table containing the current selection |
+| format-painter.md                   | Copy and apply formatting using Format Painter (UI, shortcuts, and API) |
 | insert-text-box.md                   | Insert Text Box Dialog                  |
 | spell-checker.md                     | Spell Check Configuration and Usage      |
 | collaborative-editing-core.md | Collaborative editing with Collaboration Client and Server (ASP.NET Core backend) |

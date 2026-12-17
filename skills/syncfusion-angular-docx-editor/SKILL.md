@@ -90,7 +90,7 @@ export class AppComponent implements OnInit {
 
 ## Generate Angular Code for the User's Project
 
-**Trigger keywords:** "code", "snippet", "how to", "show me", "sample", "example code", "generate code", "implement", "add to component", "configure documenteditor", "create" , "angular document editor", "docx editor", "document editor", "track changes", "load docx", "comments", "accept changes", "protect document", "find and replace", "content control"
+**Trigger keywords:** "code", "snippet", "how to", "show me", "sample", "example code", "generate code", "implement", "add to component", "configure documenteditor", "create" , "angular document editor", "docx editor", "document editor", "track changes", "load docx", "comments", "accept changes", "protect document", "find and replace", "content control", "format painter"
 
 **Workflow:**
 1. Analyze the user's request to identify the feature (e.g., track changes, restrict editing, toolbar customization).
@@ -124,11 +124,15 @@ All code snippets and examples are in the `references/` folder. Each file contai
 | form-fields.md                | Insert, inspect, fill, reset, and export form fields   |
 | comments.md                   | Add, reply to, navigate, and delete comments           |
 | track-changes.md              | Enable revisions and accept or reject changes          |
+| text-format.md                 | Text formatting, including automatic sentence capitalization |
+| export-pdf.md                 | Export the document as PDF on the client side          |
 | document-protection.md        | Read-only, comments-only, form, and revision protection|
 | spell-check.md                | Spell-check setup, suggestions, and custom dictionaries|
 | customize-toolbar.md          | Custom toolbar items, button state, and pane control   |
 | find-and-replace.md           | Search, replace, and search-results management         |
 | paste-formatting.md           | Preserve clipboard formatting with a backend service   |
+| table-position.md             | Get the position of the table containing the current selection |
+| format-painter.md            | Copy and apply formatting using Format Painter (UI, shortcuts, and API) |
 | insert-text-box.md            | Insert Text Box Dialog                  |
 | ribbon.md                     | initialize the documenteditor with Ribbon UI           |
 | customize-ribbon.md           | Customize Ribbon Tabs                                  |

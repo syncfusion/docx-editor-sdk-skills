@@ -86,6 +86,7 @@ All code snippets and examples are in the `references/` folder. Each file contai
 | spell-check.md                       | Enable and configure spell checking                |
 | customize-toolbar.md                 | Customize and control toolbar items                |
 | find-and-replace.md                  | Find and replace text                              |
+| table-position.md                    | Get the position of the table containing the current selection |
 | paste-formatting.md                  | Preserve clipboard formatting with paste support   |
 ---
 

@@ -75,6 +75,13 @@ fetch('{pasteServiceUrl}', {
 - Add server controller: `WordEditorController.cs` → paste handling endpoint
 - Update client config: replace `{pasteServiceUrl}` with your real endpoint
 
+## Paste Content
+**Context menu:** Right-click in the DOCX Editor and select **Paste**. Firefox and Safari do not support pasting from the context menu. If **Paste** does not insert content in these browsers, use the keyboard shortcuts instead: Cut (Ctrl + X), Copy (Ctrl + C), and Paste (Ctrl + V).
+
+**Ribbon:** In the Document Editor Container, select **Paste** on the **Home** tab. Use the dropdown to choose Keep Source Formatting, Match Destination Formatting, or Text Only.
+
+**API:** Call `paste()` without arguments to insert the system clipboard content at the cursor, for example `this.$refs.documenteditor.ej2Instances.editor.paste();`. Firefox and Safari do not support the clipboard access this call needs. If `paste()` does not insert content in these browsers, use the keyboard shortcuts instead: Cut (Ctrl + X), Copy (Ctrl + C), and Paste (Ctrl + V).
+
 ## Paste options
 Use the server-side paste handler to implement three paste modes:
 - Keep Source Formatting: preserve original formatting

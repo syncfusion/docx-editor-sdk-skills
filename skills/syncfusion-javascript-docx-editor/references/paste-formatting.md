@@ -15,6 +15,14 @@ editor.enableLocalPaste = true;
 
 **Requirement:** Deploy the `Syncfusion.EJ2.WordEditor.AspNet.Core` library on your web API service. This library processes clipboard data and preserves formatting during paste operations.
 
+## Paste Content
+
+**Context menu:** Right-click in the DOCX Editor and select **Paste**. Firefox and Safari do not support pasting from the context menu. If **Paste** does not insert content in these browsers, use the keyboard shortcuts instead: Cut (Ctrl + X), Copy (Ctrl + C), and Paste (Ctrl + V).
+
+**Ribbon:** In the Document Editor Container, select **Paste** on the **Home** tab. Use the dropdown to choose Keep Source Formatting, Match Destination Formatting, or Text Only.
+
+**API:** Call `paste()` without arguments to insert the system clipboard content at the cursor, for example `this.documentEditor.editor.paste();`. Firefox and Safari do not support the clipboard access this call needs. If `paste()` does not insert content in these browsers, use the keyboard shortcuts instead: Cut (Ctrl + X), Copy (Ctrl + C), and Paste (Ctrl + V).
+
 ## Keep Source Formatting
 
 Retains character styles and direct formatting (font size, italics, bold) from the copied text exactly as it appeared in the source.

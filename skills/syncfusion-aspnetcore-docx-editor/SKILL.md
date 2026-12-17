@@ -57,7 +57,7 @@ For example, the Document Editor Container component is added to the `~/Pages/In
 
 ## Generate ASP.NET Core (C#) Code for the User's Project
 
-**Trigger keywords:** "code", "snippet", "how to", "show me", "sample", "example code", "generate code", "implement", "add to view", "configure documenteditor", "create", "asp.net core document editor", "docx editor", "document editor", "track changes", "load docx", "export pdf", "comments", "accept changes", "insert table", "insert image", "table of contents", "protect document", "content control"
+**Trigger keywords:** "code", "snippet", "how to", "show me", "sample", "example code", "generate code", "implement", "add to view", "configure documenteditor", "create", "asp.net core document editor", "docx editor", "document editor", "track changes", "load docx", "export pdf", "comments", "accept changes", "insert table", "insert image", "table of contents", "protect document", "content control", "format painter"
 
 **Workflow:**
 1. Analyze the user's request to identify the feature (e.g., track changes, restrict editing, toolbar customization).
@@ -94,9 +94,13 @@ All code snippets and examples are in the `references/` folder. Each file contai
 | find-and-replace.md                  | Find and Replace Text                    |
 | form-fields.md                       | Create and Manage Form Fields            |
 | paste-formatting.md                  | Preserve paste formatting (server-side)  |
+| table-position.md                    | Get the position of the table containing the current selection |
+| format-painter.md                    | Copy and apply formatting using Format Painter (UI, shortcuts, and API) |
 | insert-text-box.md                   | Insert Text Box Dialog                  |
 | spell-check.md                       | Spell Check Integration                  |
 | track-changes.md                     | Track Changes and Manage Revisions       |
+| text-format.md                        | Text formatting, including automatic sentence capitalization |
+| export-pdf.md                        | Export the document as PDF on the client side |
 | collaborative-editing-core.md | Collaborative editing with Collaboration Client and Server (ASP.NET Core backend) |
 
 ## Key Rules for Code Generation

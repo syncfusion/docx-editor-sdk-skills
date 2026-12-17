@@ -77,6 +77,7 @@ To integrate the Syncfusion UWP DOCX Editor component directly into your project
 
 *Use these when you want C# code snippets for your UWP project.*
 
+- "Create a UWP document editor using SfRichTextBoxAdv to view and edit Word documents"  
 - "Show me how to enable the radial menu in SfRichTextBoxAdv for text formatting"  
 - "Generate code to insert and format a table in a UWP document editor"  
 - "Add comments to selected text in SfRichTextBoxAdv"  

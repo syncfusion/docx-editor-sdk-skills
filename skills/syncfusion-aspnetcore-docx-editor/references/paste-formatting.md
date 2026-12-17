@@ -19,6 +19,13 @@ documentEditor.serviceUrl = '{backendServiceUrl}';
 - `Controllers/DocumentEditorController.cs` → Ensure controller exists and inherits from Syncfusion base controller
 - `Frontend (cshtml)` → Replace `{backendServiceUrl}` with your actual backend API URL (e.g., `https://localhost:5001/api/documenteditor`)
 
+## Paste Content
+**Context menu:** Right-click in the DOCX Editor and select **Paste**. Firefox and Safari do not support pasting from the context menu. If **Paste** does not insert content in these browsers, use the keyboard shortcuts instead: Cut (Ctrl + X), Copy (Ctrl + C), and Paste (Ctrl + V).
+
+**Ribbon:** In the Document Editor Container, select **Paste** on the **Home** tab. Use the dropdown to choose Keep Source Formatting, Match Destination Formatting, or Text Only.
+
+**API:** Call `paste()` without arguments to insert the system clipboard content at the cursor, for example `documenteditor.editor.paste();`. Firefox and Safari do not support the clipboard access this call needs. If `paste()` does not insert content in these browsers, use the keyboard shortcuts instead: Cut (Ctrl + X), Copy (Ctrl + C), and Paste (Ctrl + V).
+
 ## Paste Options
 
 Three formatting options appear in the context menu when pasting from system clipboard.
