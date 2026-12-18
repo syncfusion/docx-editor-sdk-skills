@@ -117,6 +117,7 @@ All code snippets and examples are in the `references/` folder. Each file contai
 | comments.md                   | Add, reply to, navigate, and delete comments  |
 | track-changes.md              | Enable revisions and accept or reject changes |
 | export-pdf.md                 | Export the document as PDF on the client side |
+| import.md                     | Import DOCX and HTML on the client side                |
 | document-protection.md        | Read-only, comments-only, form, and revision protection |
 | spell-check.md                | Spell-check setup, suggestions, and custom dictionaries |
 | customize-toolbar.md          | Custom toolbar items, button state, and pane control |

@@ -99,6 +99,7 @@ All code snippets and examples are in the `references/` folder. Each file contai
 | track-changes.md                     | Track Changes and Manage Revisions       |
 | text-format.md                        | Text formatting, including automatic sentence capitalization |
 | export-pdf.md                        | Export the document as PDF on the client side |
+| import.md                            | Import DOCX and HTML on the client side                |
 | collaborative-editing-mvc.md | Collaborative editing with Collaboration Client and Server (ASP.NET CoMVCre backend) |
 
 ## Key Rules for Code Generation

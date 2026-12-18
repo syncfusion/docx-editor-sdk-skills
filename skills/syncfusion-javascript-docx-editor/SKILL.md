@@ -110,6 +110,7 @@ All code snippets and examples are in the `references/` folder. Each file contai
 | track-changes.md                     | Track Changes and Manage Revisions       |
 | text-format.md                        | Text formatting, including automatic sentence capitalization |
 | export-pdf.md                        | Export the document as PDF on the client side |
+| import.md                            | Import DOCX and HTML on the client side                |
 | comments.md                          | Insert, Manage, and Delete Comments      |
 | form-fields.md                       | Create and Manage Form Fields            |
 | find-and-replace.md                  | Find and Replace Text                    |
